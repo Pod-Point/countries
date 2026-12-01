@@ -2,6 +2,11 @@
 
 All notable changes to `pod-point/countries` will be documented in this file.
 
+## 3.6.0
+
+* Requires Laravel 8 (`illuminate/config`, `support` and `view` `^8.0`) and PHP >= 7.3. Apps on Laravel 7 stay on 3.5.0.
+* CI: runs Laravel 8 on PHP 7.4.
+
 ## 3.5.0
 
 * Requires Laravel 7 (`illuminate/config`, `support` and `view` `^7.0`) and PHP >= 7.2.5. Apps on Laravel 6 or older stay on 3.4.0 ([#74](https://github.com/Pod-Point/countries/pull/74)).
