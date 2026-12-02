@@ -59,7 +59,7 @@ class Service implements CurrencyService
         $query = http_build_query($params);
 
         $response = $this->client->get("{$endpoint}?{$query}");
-        $json = \GuzzleHttp\json_decode($response->getBody()->getContents(), true);
+        $json = json_decode($response->getBody()->getContents(), true, 512, JSON_THROW_ON_ERROR);
         $timestamp = Carbon::createFromTimestamp($json['timestamp']);
         $rates = $json['rates'];
 
