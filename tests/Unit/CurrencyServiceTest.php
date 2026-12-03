@@ -84,11 +84,11 @@ class CurrencyServiceTest extends TestCase
             ->willReturn($appId);
 
         $this->mockClient->expects($this->once())
-            ->method('__call')
-            ->with('get', [
-                "latest.json?{$query}",
-            ])
-            ->willReturn(new Response(200, [], \GuzzleHttp\json_encode([
+            ->method('get')
+            ->with(
+                "latest.json?{$query}"
+            )
+            ->willReturn(new Response(200, [], json_encode([
                 'timestamp' => $timestamp->timestamp,
                 'rates' => [
                     'NOK' => $rate,
@@ -132,11 +132,11 @@ class CurrencyServiceTest extends TestCase
             ->willReturn($appId);
 
         $this->mockClient->expects($this->once())
-            ->method('__call')
-            ->with('get', [
-                "historical/{$timestamp->format('Y-m-d')}.json?{$query}",
-            ])
-            ->willReturn(new Response(200, [], \GuzzleHttp\json_encode([
+            ->method('get')
+            ->with(
+                "historical/{$timestamp->format('Y-m-d')}.json?{$query}"
+            )
+            ->willReturn(new Response(200, [], json_encode([
                 'timestamp' => $timestamp->timestamp,
                 'rates' => [
                     'NOK' => $rate,

@@ -57,7 +57,7 @@ class CountryCodeViewComposer
      *
      * @return string
      *
-     * @throws \InvalidArgumentException
+     * @throws \JsonException
      */
     private function countryCodeOptions(): string
     {
@@ -90,7 +90,7 @@ class CountryCodeViewComposer
             ],
         ];
 
-        return \GuzzleHttp\json_encode($countryGroups);
+        return json_encode($countryGroups, JSON_THROW_ON_ERROR);
     }
 
     /**

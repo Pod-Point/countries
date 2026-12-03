@@ -2,6 +2,12 @@
 
 All notable changes to `pod-point/countries` will be documented in this file.
 
+## 3.8.0
+
+* Requires Laravel 9 (`illuminate/config`, `support` and `view` `^9.0`), PHP >= 8.0.2 and Guzzle 7. Laravel 9 needs `league/flysystem` 3, which conflicts with Guzzle 6. Apps on Laravel 8 stay on 3.7.0.
+* Uses PHP's `json_decode()`/`json_encode()` with `JSON_THROW_ON_ERROR` instead of Guzzle's JSON helpers, which are deprecated in Guzzle 7. Invalid JSON still throws, as a `JsonException`.
+* CI: runs Laravel 9 on PHP 8.0 and 8.1.
+
 ## 3.6.0
 
 * Requires Laravel 8 (`illuminate/config`, `support` and `view` `^8.0`) and PHP >= 7.3. Apps on Laravel 7 stay on 3.5.0.
