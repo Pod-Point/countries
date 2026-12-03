@@ -67,6 +67,6 @@ class CountryHelper extends Helper
      */
     protected function generateResultsKey(string $property, string $value): string
     {
-        return "${property}-{$value}";
+        return "{$property}-{$value}";
     }
 }
