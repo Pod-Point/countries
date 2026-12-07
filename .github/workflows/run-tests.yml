@@ -10,6 +10,9 @@ jobs:
       matrix:
         php: [ "8.0", "8.1" ]
         laravel: [ 9.* ]
+        include:
+          - php: "8.2"
+            laravel: 10.*
 
     name: PHP ${{ matrix.php }} - Laravel ${{ matrix.laravel }}
 
@@ -33,7 +36,7 @@ jobs:
       -   name: Install dependencies
           run: |
             composer require "laravel/framework:${{ matrix.laravel }}" --no-interaction --no-update
-            # Composer 2.9+ refuses Laravel 9 releases with security advisories; older Composer lacks the flag
+            # Composer 2.9+ refuses Laravel 9 and 10 releases with security advisories; older Composer lacks the flag
             FLAGS=""
             if composer update --help | grep -q -- "--no-security-blocking"; then FLAGS="--no-security-blocking"; fi
             composer update --prefer-dist --no-interaction --no-progress $FLAGS
