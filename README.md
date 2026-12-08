@@ -21,7 +21,7 @@ For Laravel 5.x and PHP <= 7.1
 composer require pod-point/countries:^3.0
 ```
 
-3.4 also supports Laravel 6, 3.5 needs Laravel 7 and PHP >= 7.2.5, 3.6 and 3.7 need Laravel 8 and PHP >= 7.3 (3.7 also runs on PHP 8), and 3.8 and later need Laravel 9, PHP >= 8.0.2 and Guzzle 7 (3.9 also runs on Laravel 10 with PHP >= 8.1). Unlike 4.x and 5.x, the 3.x line keeps the `NumberHelper` facade.
+3.4 also supports Laravel 6, 3.5 needs Laravel 7 and PHP >= 7.2.5, 3.6 and 3.7 need Laravel 8 and PHP >= 7.3 (3.7 also runs on PHP 8), and 3.8 and later need Laravel 9, PHP >= 8.0.2 and Guzzle 7 (3.9 also runs on Laravel 10 with PHP >= 8.1, and 3.10 on Laravel 11 and 12 with PHP >= 8.2). Unlike 4.x and 5.x, the 3.x line keeps the `NumberHelper` facade.
 
 For Laravel 6.x and PHP >= 7.2
 ```bash
